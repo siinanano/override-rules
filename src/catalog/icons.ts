@@ -46,7 +46,7 @@ export const ICONS = {
     spotify: `${QURE}/Spotify.png`,
     telegram: `${SELF}/Telegram.png`,
     twitter: `${QURE}/Twitter.png`,
-    other: `${QURE}Puzzle.png`,
+    other: `${QURE}/Puzzle.png`,
     weibo: `${QURE}/Weibo.png`,
     ehentai: `${SELF}/Ehentai.png`,
     pikpak: `${SELF}/PikPak.png`,
