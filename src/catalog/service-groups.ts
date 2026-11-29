@@ -62,7 +62,7 @@ export const serviceGroups: ServiceGroupDef[] = [
     {
         name: PROXY_GROUPS.JAPANWEB,
         icon: ICONS.japanweb,
-        proxies: (ctx) => 
+        proxies: (ctx) =>
             ctx.nodes.regionLayout.groupedCountries.includes(COUNTRY_KEYS.japan)
                 ? [
                       countryGroupName(COUNTRY_KEYS.japan),
@@ -131,8 +131,8 @@ export const serviceGroups: ServiceGroupDef[] = [
                       PROXY_GROUPS.MANUAL,
                       "DIRECT",
                   ]
-                : ctx.lists.defaultProxies,
-        }
+                : ctx.lists.defaultProxies;
+        },
     },
     {
         name: PROXY_GROUPS.YOUTUBE,
