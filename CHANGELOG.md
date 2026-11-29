@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.10.5](https://github.com/powerfullz/override-rules/compare/src-v2.10.4...src-v2.10.5) (2026-11-29)
+
+
+### Bug Fixes
+
+- Remove stray comma causing parsing error ([78d43c5](https://github.com/powerfullz/override-rules/commit/78d43c52ad64891e433ea65c5f610de17d556487))
 ## [2.10.3](https://github.com/powerfullz/override-rules/compare/src-v2.10.2...src-v2.10.3) (2026-11-29)
 
 
