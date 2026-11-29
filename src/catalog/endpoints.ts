@@ -7,3 +7,6 @@ export const CDN_URL = "https://cdn.jsdelivr.net";
 
 /** 用于 url-test / fallback 代理组的测速地址。 */
 export const SPEEDTEST_URL = "https://cp.cloudflare.com";
+
+/** GITHUB 前缀。 */
+export const GIT_URL = "https://raw.githubusercontent.com";

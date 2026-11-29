@@ -24,6 +24,7 @@ export const COUNTRY_KEYS = {
     hongKong: "香港",
     taiwan: "台湾",
     unitedStates: "美国",
+    japan: "日本",
 } as const;
 
 /**
@@ -45,7 +46,7 @@ export const countriesMeta: Record<string, CountryMeta> = {
         weight: 20,
         pattern:
             "台|新北|彰化|\\b(?:TW|tw)(?:[-_ ]?\\d+(?:[-_ ]?[A-Za-z]{2,})?)?\\b|Taiwan|TAIWAN|TWN|TPE|ROC|🇹🇼|🇼🇸",
-        icon: `${QURE}/Taiwan.png`,
+        icon: `${QURE}/China.png`,
     },
     新加坡: {
         weight: 30,
@@ -53,7 +54,7 @@ export const countriesMeta: Record<string, CountryMeta> = {
             "新加坡|坡|狮城|\\b(?:SG|sg)(?:[-_ ]?\\d+(?:[-_ ]?[A-Za-z]{2,})?)?\\b|Singapore|SINGAPORE|SIN|🇸🇬",
         icon: `${QURE}/Singapore.png`,
     },
-    日本: {
+    [COUNTRY_KEYS.japan]: {
         weight: 40,
         pattern:
             "日本|川日|东京|大阪|泉日|埼玉|沪日|深日|\\b(?:JP|jp)(?:[-_ ]?\\d+(?:[-_ ]?[A-Za-z]{2,})?)?\\b|Japan|JAPAN|JPN|NRT|HND|KIX|TYO|OSA|关西|Kansai|KANSAI|🇯🇵",

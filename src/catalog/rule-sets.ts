@@ -6,6 +6,7 @@
  */
 
 import { CDN_URL } from "./endpoints";
+import { GIT_URL } from "./endpoints";
 import type { RuleProvider } from "../types/clash";
 
 export const ruleSets = {
@@ -57,14 +58,6 @@ export const ruleSets = {
         url: `${CDN_URL}/gh/powerfullz/override-rules@master/ruleset/EHentai.list`,
         path: "./ruleset/EHentai.list",
     },
-    SteamFix: {
-        type: "http",
-        behavior: "classical",
-        format: "text",
-        interval: 86400,
-        url: `${CDN_URL}/gh/powerfullz/override-rules@master/ruleset/SteamFix.list`,
-        path: "./ruleset/SteamFix.list",
-    },
     AdditionalFilter: {
         type: "http",
         behavior: "classical",
@@ -96,6 +89,30 @@ export const ruleSets = {
         interval: 86400,
         url: "https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/gfw.txt",
         path: "./ruleset/GFWList.yaml",
+    },
+    Other: {
+        type: "http",
+        behavior: "classical",
+        format: "text",
+        interval: 86400,
+        url: `${GIT_URL}/siinanano/override-rules/refs/heads/main/ruleset/Other.list`,
+        path: "./ruleset/Other.list",
+    },
+    Nikke: {
+        type: "http",
+        behavior: "classical",
+        format: "text",
+        interval: 86400,
+        url: `${GIT_URL}/siinanano/override-rules/refs/heads/main/ruleset/Nikke.list`,
+        path: "./ruleset/Nikke.list",
+    },
+    Fantia: {
+        type: "http",
+        behavior: "classical",
+        format: "text",
+        interval: 86400,
+        url: `${GIT_URL}/siinanano/override-rules/refs/heads/main/ruleset/Fantia.list`,
+        path: "./ruleset/Fantia.list",
     },
 } satisfies Record<string, RuleProvider>;
 

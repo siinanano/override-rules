@@ -92,6 +92,15 @@ export const FAKE_IP_FILTER: readonly string[] = [
     "api.bilibili.com",
     "a.w.bilicdn1.com",
     "+.apt-agent.com",
+    "+.apt-agent.com",
+    "+.baidu.com",
+    "+.bdimg.com",
+    "+.bdstatic.com",
+    "+.baidupcs.com",
+    "+.baidustatic.com",
+    "+.baiducontent.com",
+    "+.tiebaimg.com",
+    "+.baifubao.com",
 ];
 
 /** 默认直连 DNS 服务器。 */

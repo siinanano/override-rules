@@ -50,14 +50,27 @@ export const serviceGroups: ServiceGroupDef[] = [
         proxies: (ctx) => ctx.lists.defaultProxies,
     },
     {
-        name: PROXY_GROUPS.CRYPTO,
-        icon: ICONS.crypto,
+        name: PROXY_GROUPS.NIKKE,
+        icon: ICONS.nikke,
         proxies: (ctx) => ctx.lists.defaultProxies,
     },
     {
-        name: PROXY_GROUPS.FINANCE,
-        icon: ICONS.finance,
-        proxies: (ctx) => ctx.lists.defaultProxiesDirect,
+        name: PROXY_GROUPS.BANGUMI,
+        icon: ICONS.bangumi,
+        proxies: (ctx) => ctx.lists.defaultProxies,
+    },
+    {
+        name: PROXY_GROUPS.JAPANWEB,
+        icon: ICONS.japanweb,
+        proxies: (ctx) => 
+            ctx.nodes.regionLayout.groupedCountries.includes(COUNTRY_KEYS.japan)
+                ? [
+                      countryGroupName(COUNTRY_KEYS.japan),
+                      PROXY_GROUPS.SELECT,
+                      PROXY_GROUPS.MANUAL,
+                      "DIRECT",
+                  ]
+                : ctx.lists.defaultProxies,
     },
     {
         name: PROXY_GROUPS.APPLE,
@@ -72,6 +85,11 @@ export const serviceGroups: ServiceGroupDef[] = [
     {
         name: PROXY_GROUPS.MICROSOFT,
         icon: ICONS.microsoft,
+        proxies: (ctx) => ctx.lists.defaultProxies,
+    },
+    {
+        name: PROXY_GROUPS.STEAM,
+        icon: ICONS.steam,
         proxies: (ctx) => ctx.lists.defaultProxies,
     },
     {
@@ -102,15 +120,19 @@ export const serviceGroups: ServiceGroupDef[] = [
     {
         name: PROXY_GROUPS.BAHAMUT,
         icon: ICONS.bahamut,
-        proxies: (ctx) =>
-            ctx.nodes.regionLayout.groupedCountries.includes(COUNTRY_KEYS.taiwan)
+        proxies: (ctx) => {
+            const groupedCountries = ctx.nodes.regionLayout.groupedCountries;
+            return groupedCountries.includes(COUNTRY_KEYS.taiwan) &&
+                groupedCountries.includes(COUNTRY_KEYS.hongKong)
                 ? [
                       countryGroupName(COUNTRY_KEYS.taiwan),
+                      countryGroupName(COUNTRY_KEYS.hongKong),
                       PROXY_GROUPS.SELECT,
                       PROXY_GROUPS.MANUAL,
                       "DIRECT",
                   ]
                 : ctx.lists.defaultProxies,
+        }
     },
     {
         name: PROXY_GROUPS.YOUTUBE,
@@ -148,22 +170,15 @@ export const serviceGroups: ServiceGroupDef[] = [
         proxies: (ctx) => ctx.lists.defaultProxies,
     },
     {
+        name: PROXY_GROUPS.OTHER,
+        icon: ICONS.other,
+        proxies: (ctx) => ctx.lists.defaultProxies,
+    },
+    {
         name: PROXY_GROUPS.WEIBO,
         icon: ICONS.weibo,
         includeAll: true,
         proxies: (ctx) => ctx.lists.defaultProxiesDirect,
-    },
-    {
-        name: PROXY_GROUPS.TRUTH_SOCIAL,
-        icon: ICONS.truthSocial,
-        proxies: (ctx) =>
-            ctx.nodes.regionLayout.groupedCountries.includes(COUNTRY_KEYS.unitedStates)
-                ? [
-                      countryGroupName(COUNTRY_KEYS.unitedStates),
-                      PROXY_GROUPS.SELECT,
-                      PROXY_GROUPS.MANUAL,
-                  ]
-                : ctx.lists.defaultProxies,
     },
     {
         name: PROXY_GROUPS.EHENTAI,

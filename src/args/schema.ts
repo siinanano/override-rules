@@ -7,9 +7,9 @@ export const ARG_DEFAULTS = {
     /** 地区代理组类型：0=select，1=url-test，2=load-balance。 */
     groupType: 1,
     /** 地区节点数量小于该值时不生成地区组。 */
-    countryThreshold: 2,
+    countryThreshold: 1,
     /** 启用 IPv6 支持。 */
-    ipv6Enabled: false,
+    ipv6Enabled: true,
     /** 输出完整内核配置。 */
     fullConfig: false,
     /** 启用 TCP keep-alive。 */

@@ -5,12 +5,14 @@
  */
 
 import { CDN_URL } from "./endpoints";
+import { GIT_URL } from "./endpoints";
 
 /** Koolson/Qure 彩色图标集。 */
 const QURE = `${CDN_URL}/gh/Koolson/Qure@master/IconSet/Color`;
 
 /** 本仓库自带图标。 */
 const SELF = `${CDN_URL}/gh/powerfullz/override-rules@master/icons`;
+const NANO = `${GIT_URL}/siinanano/override-rules/refs/heads/main/icons`;
 
 /** shindgewongxj/WHATSINStash 图标集。 */
 const STASH = `${CDN_URL}/gh/shindgewongxj/WHATSINStash@master/icon`;
@@ -26,11 +28,13 @@ export const ICONS = {
     landing: `${QURE}/Airport.png`,
     staticResources: `${QURE}/Cloudflare.png`,
     aiService: `${QURE}/ChatGPT.png`,
-    crypto: `${QURE}/Cryptocurrency_1.png`,
-    finance: `${SELF}/Nasdaq.png`,
+    nikke: `${NANO}/Nikke.png`,
+    bangumi: `${NANO}/Bangumi.png`,
+    japanweb: `${QURE}/Japan.png`,
     apple: `${QURE}/Apple_2.png`,
     google: `${MINI}/Google.png`,
     microsoft: `${SELF}/Microsoft_Copilot.png`,
+    steam: `${QURE}/Steam.png`,
     xbox: `${QURE}/Xbox.png`,
     github: `${QURE}/GitHub.png`,
     bilibili: `${QURE}/bilibili.png`,
@@ -42,8 +46,8 @@ export const ICONS = {
     spotify: `${QURE}/Spotify.png`,
     telegram: `${SELF}/Telegram.png`,
     twitter: `${QURE}/Twitter.png`,
+    other: `${QURE}Puzzle.png`,
     weibo: `${QURE}/Weibo.png`,
-    truthSocial: `${SELF}/Truth_Social.png`,
     ehentai: `${SELF}/Ehentai.png`,
     pikpak: `${SELF}/PikPak.png`,
     sogouInput: `${SELF}/Sougou.png`,
