@@ -114,6 +114,14 @@ export const ruleSets = {
         url: `${GIT_URL}/siinanano/override-rules/refs/heads/main/ruleset/Fantia.list`,
         path: "./ruleset/Fantia.list",
     },
+    AIServices: {
+        type: "http",
+        behavior: "classical",
+        format: "yaml",
+        interval: 86400,
+        url: `${CDN_URL}/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml`,
+        path: "./ruleset/AIServices.yaml",
+    },
 } satisfies Record<string, RuleProvider>;
 
 /** `ADBlock` 的替代下载源（1=adrules.top，3=AWAvenue；2 使用 `ruleSets.ADBlock`）。 */

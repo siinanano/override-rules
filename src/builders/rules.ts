@@ -44,6 +44,7 @@ export function buildRules({
         `GEOSITE,category-cryptocurrency,${PROXY_GROUPS.OTHER}`,
         `GEOSITE,category-finance,${PROXY_GROUPS.OTHER}`,
         `GEOSITE,category-ai-!cn,${PROXY_GROUPS.AI_SERVICE}`,
+        ruleSet("AIServices", PROXY_GROUPS.AI_SERVICE),
         `GEOSITE,bangumi,${PROXY_GROUPS.BANGUMI}`,
         `GEOSITE,pixiv,${PROXY_GROUPS.JAPANWEB}`,
         `GEOSITE,dlsite,${PROXY_GROUPS.JAPANWEB}`,
