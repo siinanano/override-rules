@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.10.6](https://github.com/powerfullz/override-rules/compare/src-v2.10.5...src-v2.10.6) (2026-12-02)
+
+
+### Features
+
+- 添加规则 ([f9795d8](https://github.com/powerfullz/override-rules/commit/f9795d843086f78cda4b7b5698c51f99164d7740))
 ## [2.10.5](https://github.com/powerfullz/override-rules/compare/src-v2.10.4...src-v2.10.5) (2026-11-29)
 
 
