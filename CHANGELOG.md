@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.10.7](https://github.com/powerfullz/override-rules/compare/src-v2.10.6...src-v2.10.7) (2026-12-25)
+## [2.10.8](https://github.com/powerfullz/override-rules/compare/src-v2.10.6...src-v2.10.8) (2026-12-25)
 
 
 ### Features
