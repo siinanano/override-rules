@@ -122,6 +122,22 @@ export const ruleSets = {
         url: `${CDN_URL}/gh/VPSDance/ai-proxy-rules@main/rules/clash/global.yaml`,
         path: "./ruleset/AIServices.yaml",
     },
+    SteamProxy: {
+        type: "http",
+        behavior: "domain",
+        format: "text",
+        interval: 86400,
+        url: `${GIT_URL}/siinanano/override-rules/refs/heads/main/ruleset/SteamProxy.list`,
+        path: "./ruleset/SteamProxy.list",
+    },
+    SteamDirect: {
+        type: "http",
+        behavior: "domain",
+        format: "text",
+        interval: 86400,
+        url: `${GIT_URL}/siinanano/override-rules/refs/heads/main/ruleset/SteamDirect.list`,
+        path: "./ruleset/SteamDirect.list",
+    },
 } satisfies Record<string, RuleProvider>;
 
 /** `ADBlock` 的替代下载源（1=adrules.top，3=AWAvenue；2 使用 `ruleSets.ADBlock`）。 */

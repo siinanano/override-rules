@@ -1,0 +1,15 @@
+# Steam Store
++.steampowered.com
++.steamstatic.com
++.steamgames.com
+
+# Steam Community
++.steamcommunity.com
+
+# Steam Community CDN
+steamcommunity-a.akamaihd.net
+steamuserimages-a.akamaihd.net
+
+# Steam Store API / assets
+store.steampowered.com
+api.steampowered.com
