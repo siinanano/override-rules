@@ -101,6 +101,25 @@ export const FAKE_IP_FILTER: readonly string[] = [
     "+.baiducontent.com",
     "+.tiebaimg.com",
     "+.baifubao.com",
+
+    // Steam 下载、更新及内容分发：使用真实 DNS IP，避免部分下载组件与 Fake-IP 兼容性问题
+    "+.steamcontent.com",
+    "+.steamusercontent.com",
+    "+.steampipe.akamaized.net",
+    "+.steampipe-kr.akamaized.net",
+    "+.steampipe-partner.akamaized.net",
+    "+.steamcdn-a.akamaihd.net",
+    "+.steamserver.net",
+
+    // Steam Workshop / UGC 下载
+    "steamcloudsweden.blob.core.windows.net",
+    "steamugcquincy.blob.core.windows.net",
+
+    // Steam 中国大陆下载 CDN
+    "+.dl.steam.clngaa.com",
+    "+.st.dl.bscstorage.net",
+    "+.st.dl.eccdnx.com",
+    "+.st.dl.pinyuncloud.com",
 ];
 
 /** 默认直连 DNS 服务器。 */
