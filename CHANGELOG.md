@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.10.7](https://github.com/powerfullz/override-rules/compare/src-v2.10.6...src-v2.10.7) (2026-12-25)
+
+
+### Features
+
+- 修改steam规则 ([f4c0397](https://github.com/powerfullz/override-rules/commit/f4c039733aeb251508015cbb12198aa52b150998))
+- 添加规则 ([ae4bf0a](https://github.com/powerfullz/override-rules/commit/ae4bf0a3cec5ede4f9920392773b1da2ba3de21a))
 ## [2.10.6](https://github.com/powerfullz/override-rules/compare/src-v2.10.5...src-v2.10.6) (2026-12-02)
 
 
